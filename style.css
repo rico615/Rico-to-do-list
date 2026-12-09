@@ -506,3 +506,94 @@ footer {
         width: 100%;
     }
 }
+
+/* MOBILE RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+
+    body {
+        margin: 0;
+        padding: 12px;
+        overflow-x: hidden;
+    }
+
+    .app-container {
+        flex-direction: column;
+        width: 100%;
+        min-height: 100vh;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 15px;
+    }
+
+    .sidebar nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .main-content {
+        width: 100%;
+        padding: 15px 5px;
+    }
+
+    .stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .form-options {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .form-options input,
+    .form-options select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    #task-input,
+    #reminder-input {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .task-card {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .task-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    button {
+        min-height: 42px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .main-content h1 {
+        font-size: 25px;
+    }
+
+    .task-card {
+        padding: 12px;
+    }
+
+    .task-actions button {
+        flex: 1;
+    }
+}
