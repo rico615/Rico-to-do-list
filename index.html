@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rico Tasks | To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">RICO<span>.</span></h2>
+            <p class="sidebar-text">TASK MANAGER</p>
+
+            <nav>
+                <a href="#" class="nav-link active">☑ All Tasks</a>
+                <a href="#task-list" class="nav-link">◷ My Tasks</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Stay focused.</p>
+                <p>Get things done.</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="top-header">
+                <div>
+                    <p class="welcome">WELCOME BACK 👋</p>
+                    <h1>My Tasks</h1>
+                    <p class="subtitle">Organize your day and get things done.</p>
+                </div>
+                <div class="profile">R</div>
+            </header>
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div class="stat-card">
+                    <p>Total Tasks</p>
+                    <h2 id="total-count">0</h2>
+                    <span>All your tasks</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed</p>
+                    <h2 id="completed-count">0</h2>
+                    <span>Tasks finished</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending</p>
+                    <h2 id="pending-count">0</h2>
+                    <span>Tasks remaining</span>
+                </div>
+
+            </section>
+
+            <!-- Add Task -->
+            <section class="task-form-section">
+
+                <h2 id="form-heading">Add a New Task</h2>
+
+                <form id="task-form">
+
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="What do you need to do?"
+                        required
+                    >
+
+                    <div class="form-options">
+
+                        <select id="category-input">
+                            <option value="Personal">Personal</option>
+                            <option value="Study">Study</option>
+                            <option value="Work">Work</option>
+                            <option value="Shopping">Shopping</option>
+                            <option value="Other">Other</option>
+                        </select>
+
+                        <input
+                            type="datetime-local"
+                            id="reminder-input"
+                            title="Set a reminder for this task"
+                        >
+
+                        <button type="submit" id="submit-btn">
+                            + Add Task
+                        </button>
+
+                        <button type="button" id="cancel-edit" hidden>
+                            Cancel
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+            <!-- Task Controls -->
+            <section class="task-controls">
+
+                <div>
+                    <h2>Your Tasks</h2>
+                    <p class="subtitle">Manage everything in one place.</p>
+                </div>
+
+                <input
+                    type="search"
+                    id="search-input"
+                    placeholder="🔍 Search tasks..."
+                >
+
+            </section>
+
+            <!-- Filters -->
+            <section class="filters">
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="pending">Pending</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Study">Study</option>
+                    <option value="Work">Work</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Other">Other</option>
+                </select>
+
+            </section>
+
+            <!-- Task List -->
+            <section id="task-list" class="task-list">
+                <!-- JavaScript will display tasks here -->
+            </section>
+
+            <footer>
+                Made with ❤️ by Rico
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
