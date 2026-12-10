@@ -273,3 +273,10 @@ setInterval(checkReminders, 1000);
 // SHOW TASKS WHEN PAGE OPENS
 displayTasks();
 checkReminders();
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+            .then(() => console.log("Rico Tasks app is ready!"))
+            .catch(error => console.log("Service Worker error:", error));
+    });
+}
