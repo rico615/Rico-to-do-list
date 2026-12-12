@@ -1,6 +1,7 @@
 const CACHE_NAME = "rico-tasks-v2";
 
-const FILES_TO_CACHE = [
+const FILES_TO_CACHE = ["./icon-192.png",
+"./icon-512.png"]
   "./",
   "./index.html",
   "./style.css",
